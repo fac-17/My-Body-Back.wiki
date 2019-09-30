@@ -1,41 +1,40 @@
 
-## Onboarding Page
-- As a user, I want the onboarding to be concise and understandable.
-- As a user I want to see a description of the app and be guided through the steps where necessary
-- As a user, I want a button to take me to the next section quickly
+## What do I want as a user...
 
-## Event Creation Form (user A)
-- As a user, I want to select the occassion (date, friends, work)
-- As a user, I want to be able to input time and date 
-- As a user, I want to select the vibe/style of the meeting venue
-- As a user, I want to be able to input my location either by postcode or have the app automatically pick my location(gps)
-- As a user, I want to be able to know if I filled in the form correctly, and receive a notification if it was incorrect.
-- As a user, If my even form was submitted correctly, I want to see confirmation that my event was created, and only then see a link to share my event.
-- As a user, I want to have a clear and simple way to share the event with my friend.
+*  As a user, I want to find information about trauma. 
 
-## Location Input Form (user B)
-- As a user, I want to get the event information provided by user A 
-- As a user, I want to know why I am asked to provide my postcode
-- As a user, I need to be able to input my postcode
-- as a user, i need to validate my form when i'm done
-- As a user, I want to be able to change my departure location after confirmation
+*  As a user, I want to find information about how my emotions work.
 
-## Location/Venue choices
-- As a user, I want to be able to browse my options without having to make a decision straight away.
-- As a user, I want to be able to find out more information about every option.
-- As a user, I want to pick the options I like.
-- As a user, I want to remove the options I don't like.
-- As a user, I only want to be asked once for my prefered location/venue
-- As a user, I want to validate my choices
+* As a user, I want to find practical advice to make the appointment easier. 
 
-## Final Venue Confirmation (chosen by app) and Route suggestions
-- As a user, I want to be notified as soon as a venue has been selected by the computer
-- As a user, I want to be able to see more information about the venue 
-- As a user, I want to compare the price and travel/departure time of different route options 
-- As a user, I want to select between different types of transport 
-- As a user, I want to be able to click on any route to see more info.
+*  As a user, I want to find techniques for helping myself when I'm feeling anxious or afraid (breathing techniques etc.).
 
-## Route Description
-- As a user, I want to see a step by step route description
-- As a user, I want to be able to go back and view other routes.
-- As a user, I want to be able to go back to choose another route option
+*  As a user, I want to find techniques for when I'm having a flashback or a panic attack.
+
+*  As a user I want an easy way to communicate my needs to a medical professional.
+
+*  As user, I want to easily seek help if I'm feeling distressed.
+
+* As a user, I'd like to learn how to be kinder to myself.
+
+* As a user, I want to learn how to challenge self-critical thoughts.
+
+*  As a user, I want to be able to use the app discreetly.
+
+*  As a user, I'd like a button to exit quickly.
+
+*  As a user, I want to be able to view options (on a menu) on different types of content.
+
+*  As a user, I want to be able to find encouragement from people who understand (notes of love & link to Instagram for more).
+
+* As a user, I'd like to be able to listen to an audio file.
+
+* As a user, I'd like to be able to watch a video.
+
+* As a user, I'd like to be linked other support services including medical and psychological help.
+
+* As a user, I'd like feel reassured that the app doesn't collect any personal data.
+
+* As a user, I'd like to find supportive & encouraging material for on the day of my appointment (incl. notes of love) e.g. "On the day of the appointment, have a look at the notes of love"
+
+* As a user, I'd like to start to believe I can make it to an appointment
