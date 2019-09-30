@@ -10,4 +10,4 @@ You can find a breakdown of these four roles as provided by Founders & Coders [h
 [@laleonie](https://github.com/laleonie)
 
 ## QA Lead
-[@georgiamshaw](https://github.com/georgiamshaw)
+[@sarahyjja](https://github.com/sarahyjja)
