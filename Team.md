@@ -2,6 +2,9 @@
 [@mkatenolan](https://github.com/mkatenolan)
 DevOps
 
+I'm Martha, a literature and linguistics graduate turned full-stack web developer. Before learning to code, I lived abroad for three years and worked as an EFL teacher prior to working at a startup in Berlin where I evolved from an intern to a QA and Support Engineer. The blend of creativity and problem-solving is what drew me to web development and since I started teaching myself, I haven't looked back.
+
+I'm passionate about building software for everyone and would like to help develop diversity in the sector by contributing to the education that makes it possible. What I love most about coding are the endless opportunities to develop skills and learn new technologies. After Founders and Coders, my aim is to work in a supportive environment where I can solidify my skills and create seamless user experiences.
 
 ## Francesca
 [@frannyfra](https://github.com/frannyfra)
