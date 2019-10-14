@@ -8,6 +8,10 @@ Our prototyping was done on Figma
 
 We ran through multiple iterations (which can be viewed on our Figma):
 
+![](https://i.imgur.com/bVm0uUc.png)
+![](https://i.imgur.com/Rnglxzt.png)
+![](https://i.imgur.com/pYgMPF4.png)
+
 ---
 
 We found that we'd have a lot of content to add to the site and we were concerned this could be overwhelming for the users or too much to implement. 
