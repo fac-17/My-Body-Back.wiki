@@ -1,13 +1,12 @@
 ## Dependencies 
 
-- [Dotenv](https://www.npmjs.com/package/dotenv)
-- [Geolib](https://www.npmjs.com/package/geolib)
+- [React Router](https://reacttraining.com/react-router/)
+- [React Swipeable](https://www.npmjs.com/package/react-swipeable)
+
+
 
 ## Dev Dependencies
 
-- [Tape](https://www.npmjs.com/package/tape)
-- [Tap-spec](https://www.npmjs.com/package/tap-spec)
-- [Supertest](https://www.npmjs.com/package/supertest)
-- [Eslint](https://www.npmjs.com/package/eslint)
-- [Nock](https://www.npmjs.com/package/nock)
-- [Nodemon](https://www.npmjs.com/package/nodemon)
+- [React testing library](https://testing-library.com/react)
+- [JEST](https://jestjs.io/)
+- [Enzyme](https://airbnb.io/enzyme/)
