@@ -1,12 +1,22 @@
-* Set up file structure and added our dependencies.
-* Set up Express server, deployed to Heroku and integrated with Travis.
-* Set up our form on the front end. This is inside an image carousel, so that each input field appears on a different page.
-* Wrote a resusable API call for all of our request modules.
-* Made simultaneous requests for postcode conversion using Promise.all.
-* Find the mid location between two postcodes by using the geolib module.
-* Feed this middle location (by using the longtitude and latitude) into our Yelp API endpoint to generate a list of venues in this location.
-* Retriving details from the API response to display on our venue page.
-* Added swiping function on mobile for our image carousel.
-* Added help and info pop ups onto the home and question mark images.
-* Added links to open up Citymapper.
-* Added link to add event to Google calendar.
+# Build Sprint 1
+
+##  What we learnt
+- React Router
+- Using React packages for functionality
+    - React Swipeable replaced a huge amount of DOM manipulation we'd have had to do.
+- Testing
+    - Tesing components in the way the user would access the app rather than with test IDs
+    - For the first few components we tested as we built
+- Using a Switch in our router to route to 404 Page
+
+## Our approach
+- Each day we set ourselves a goal and tried to complete it by the end of the day
+- Almost every day we were successful!
+- We designed our components as we built them
+- We kept up with user research throughout the week and asked our mentor to conduct a code review on day four
+- All our issues were labelled and prioritised
+- All pull requests were reviewed in detail before being merged
+
+## What we struggled with
+- We were originally using testing on test-ids and had to change our approach after learning more about testing
+- We had an issue with Netlify giving 404s on our end points
