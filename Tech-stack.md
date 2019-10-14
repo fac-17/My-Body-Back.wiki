@@ -4,7 +4,7 @@
 - [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [React](https://reactjs.org/)
 - [React Router](https://reacttraining.com/react-router/)
-- [React Swipeable] (https://www.npmjs.com/package/react-swipeable)
+- [React Swipeable](https://www.npmjs.com/package/react-swipeable)
 - [JEST](https://jestjs.io/)
 - [React testing library](https://testing-library.com/react)
 - [Netlify](https://www.netlify.com/)
